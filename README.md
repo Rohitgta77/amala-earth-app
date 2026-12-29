@@ -1,4 +1,4 @@
-# Amala Earth: my work
+# <img src="https://rohitgta77.github.io/myResume/images/logo-amala-earth.png" width="40" alt=""> Amala Earth: my work
 
 <img src="preview.svg" alt="Drawing about Amala Earth" width="100%">
 
@@ -21,7 +21,7 @@ Flutter, Dart, Clean Architecture, SOLID, Shopify, Firebase, SQLite
 
 ## Good to know
 
-This is a page about my work, not the official repository. It has no source code, because the code belongs to Amala Earth. The picture is my own drawing, not a screen from the app.
+This is a page about my work, not the official repository. It has no source code, because the code belongs to Amala Earth. The logo belongs to Amala Earth. The big picture is my own drawing, not a screen from the app.
 
 ---
 
